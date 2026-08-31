@@ -4,3 +4,10 @@
   color:#fde68a;
   font-family: sans-serif;
 }
+
+  .hero .btn {
+  color: #0f172a;
+  background-color: #fde68a;
+  padding: .6rem 1rem;
+  margin-top: 1rem;
+}
